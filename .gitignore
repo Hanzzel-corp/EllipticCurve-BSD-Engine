@@ -1,0 +1,14 @@
+# Entorno virtual
+env/
+.venv/
+
+# Archivos temporales
+__pycache__/
+*.pyc
+
+# Archivos grandes o no versionables
+*.dll
+*.exe
+
+# Configuración de VSCode
+.vscode/
