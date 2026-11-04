@@ -7,8 +7,7 @@ Autor: José Zamora (Hanzzel Corp ∑Δ9)
 Este proyecto nació con un objetivo simple:
 entender y reconstruir desde cero el análisis numérico del problema de Birch–Swinnerton–Dyer (BSD) sin depender de software especializado como Sage, PARI/GP o Magma.
 
-Durante el proceso desarrollé varias versiones experimentales hasta llegar a una versión completa y estable:
-BSD Engine v4.1, un motor numérico capaz de analizar curvas elípticas reales, calcular su función L, estimar su rango y evaluar todos los elementos involucrados en la fórmula BSD.
+Durante el proceso desarrollé varias versiones experimentales hasta llegar a una versión experimental: BSD Engine v4.1. El motor implementa cálculos y estimaciones numéricas para curvas elípticas; la cobertura, precisión y validez de cada componente deben evaluarse por separado.
 
 Todo el código es abierto, transparente y reproducible.
 
@@ -35,8 +34,7 @@ Analiza primos relevantes y genera los coeficientes necesarios para la expansió
 
 4. Evalúa la función L en el punto crítico
 
-Este es el corazón del problema BSD.
-El motor implementa integraciones numéricas y aproximaciones inspiradas en métodos reales utilizados por software profesional.
+Este es un componente central del análisis numérico BSD. El motor implementa integraciones y aproximaciones cuya precisión debe contrastarse con casos de referencia y software especializado.
 
 5. Detecta el rango
 
@@ -48,11 +46,11 @@ Incluye integración real para curvas en modelo corto y aproximación extendida 
 
 7. Estima torsión, regulador y Tamagawa
 
-Si no detecta torsión explícita, aplica valores conservadores para permitir continuar con el cálculo BSD.
+Si no detecta torsión explícita, puede aplicar valores de respaldo para continuar la exploración. Esos valores no deben interpretarse como invariantes demostrados.
 
 8. Estima el valor de Sha
 
-Usa la ecuación BSD en modo numérico para producir una estimación aproximada del misterioso grupo Sha.
+Usa la fórmula BSD con los valores disponibles para producir una estimación exploratoria de Sha. No calcula ni determina el grupo Sha de forma rigurosa.
 
 📌 Pruebas Incluidas
 
@@ -130,7 +128,7 @@ Finalmente repliqué técnicas que normalmente solo existen en software matemát
 
 Lo que se obtuvo es:
 
-✔ una herramienta numérica completa
+✔ una herramienta numérica experimental, con componentes cuya precisión requiere validación
 
 ✔ escrita desde cero
 
@@ -138,7 +136,7 @@ Lo que se obtuvo es:
 
 ✔ extensible a futuros trabajos
 
-✔ lista para ser usada como recurso abierto
+✔ disponible para inspección y experimentación
 
 Este motor es también la base para avanzar hacia un análisis más profundo, incluido el estudio del problema BSD desde mi propio marco matemático NCT.
 
@@ -150,3 +148,11 @@ Libre para investigación, docencia y experimentación.
 📌 Contacto
 
 José Zamora — Hanzzel Corp ∑Δ9
+
+---
+
+## Dirección de investigación y autoría
+
+**José Zamora — Investigador principal independiente (Independent Principal Investigator), Hanzzel Corp.**
+
+Este repositorio es un proyecto individual del ecosistema Hanzzel Corp. Su pertenencia al ecosistema no implica integración técnica con NCT ni validación de resultados más allá de la evidencia documentada aquí.
