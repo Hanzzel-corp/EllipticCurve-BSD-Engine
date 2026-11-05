@@ -77,9 +77,7 @@ PROBLEMAS_MATEMATICO_4/
 └── README.md
 
 
-La versión recomendada para uso público es:
-
-BSD_Engine_v4.1-FULL.py
+La versión completa disponible en la raíz es `BSD_Engine_v4.0-FULL.py`. El archivo conserva internamente la identificación **BSD Engine v4.1** en sus encabezados; se mantiene el nombre de archivo histórico para que el comando coincida con la ruta real del repositorio.
 
 Incluye:
 
